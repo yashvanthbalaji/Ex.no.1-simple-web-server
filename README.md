@@ -1,5 +1,7 @@
 
 ## Ex 01 -Simple Web Server using Spring Boot
+## Name: Balaji A
+## Register Number: 212223040023
 
 ## AIM:
 To develop a Simple Web Server using Spring Boot that can handle basic HTTP requests and return appropriate responses through RESTful endpoints.
@@ -41,7 +43,7 @@ Stop the Spring Boot server once testing is complete.
 
 
 ## Program 
-
+```
 simple-web-server/
 ├── src/
 │   └── main/
@@ -53,8 +55,9 @@ simple-web-server/
 │           └── application.properties
 ├── pom.xml
 
+```
  ### Pom.xml
-
+```
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
@@ -91,9 +94,9 @@ simple-web-server/
         </plugins>
     </build>
 </project>
-
+```
 ### DemoApplication.java
-
+```
 package com.example.demo;
 
 import org.springframework.boot.SpringApplication;
@@ -106,8 +109,9 @@ public class DemoApplication {
     }
 }
 
-
+```
 ### HelloController.java
+```
 package com.example.demo;
 
 import org.springframework.web.bind.annotation.GetMapping;
@@ -122,7 +126,7 @@ public class HelloController {
     }
 }
 
-
+```
 ### application.properties:
 
  server.port=8081
@@ -130,6 +134,9 @@ public class HelloController {
 
 
 
-Output:
+## Output:
 
+<img width="1117" height="680" alt="image" src="https://github.com/user-attachments/assets/c8b48e52-230a-480e-89d5-1ed18a6ad1f1" />
 
+## Result:
+Thus, the Simple Web Server using Spring Boot was successfully created and executed.
